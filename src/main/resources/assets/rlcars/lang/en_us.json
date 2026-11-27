@@ -1,0 +1,10 @@
+{
+  "item.rlcars.rocket_car": "Rocket Car",
+  "entity.rlcars.rocket_car": "Rocket Car",
+  "key.categories.rlcars": "Rocket Cars",
+  "key.rlcars.boost": "Boost",
+  "key.rlcars.air_roll": "Air Roll / Powerslide",
+  "key.rlcars.roll_left": "Air Roll Left",
+  "key.rlcars.roll_right": "Air Roll Right",
+  "rlcars.hint": "W/S drive · A/D steer · Space jump (tap again = flip) · Ctrl boost · Alt air roll · Shift exit"
+}

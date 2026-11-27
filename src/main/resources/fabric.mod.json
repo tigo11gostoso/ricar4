@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rlcars",
+  "version": "${version}",
+  "name": "Rocket Cars",
+  "description": "Carros com física estilo Rocket League: boost, salto, double jump, flips, air roll, wall ride.",
+  "authors": ["tu"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.rlcars.RLCarsMod"],
+    "client": ["com.rlcars.client.RLCarsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
